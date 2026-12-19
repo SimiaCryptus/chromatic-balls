@@ -98,7 +98,7 @@
       "data": {
         "slug": "bumper-parlor",
         "narrative": "Table 5 (Bumper Parlor): Pop bumpers, pinball slingshots, spinner, and live bottom flipper apron.",
-        "imageRelPath": "screenshots/01-bumper-parlor.png",
+        "imageRelPath": "screenshots/01-bumper-parlor.webp",
         "index": 1
       },
       "id": 3,
@@ -126,7 +126,7 @@
       "data": {
         "slug": "live-flippers",
         "narrative": "Live rally in Bumper Parlor with the flipper control bar active at the bottom of the arena.",
-        "imageRelPath": "screenshots/02-live-flippers.png",
+        "imageRelPath": "screenshots/02-live-flippers.webp",
         "index": 2
       },
       "id": 5,
@@ -154,7 +154,7 @@
       "data": {
         "slug": "prism-multiball",
         "narrative": "Table 8 (Prism Multiball): Upper Drop Targets, Nova and Prism balls, pop bumpers, and 10-pin rack.",
-        "imageRelPath": "screenshots/03-prism-multiball.png",
+        "imageRelPath": "screenshots/03-prism-multiball.webp",
         "index": 3
       },
       "id": 7,
@@ -182,7 +182,7 @@
       "data": {
         "slug": "chromatic-cathedral",
         "narrative": "Table 10 (Chromatic Cathedral): All six sports unified on a single Par-6 grand finale tabletop.",
-        "imageRelPath": "screenshots/04-chromatic-cathedral.png",
+        "imageRelPath": "screenshots/04-chromatic-cathedral.webp",
         "index": 4
       },
       "id": 9,
@@ -210,7 +210,7 @@
       "data": {
         "slug": "cathedral-rally",
         "narrative": "Chromatic Cathedral in live motion — bumpers, pins, flippers, and shuffleboard deck all in play.",
-        "imageRelPath": "screenshots/05-cathedral-rally.png",
+        "imageRelPath": "screenshots/05-cathedral-rally.webp",
         "index": 5
       },
       "id": 11,

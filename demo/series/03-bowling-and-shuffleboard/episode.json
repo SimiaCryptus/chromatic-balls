@@ -29,25 +29,25 @@
         {
           "kind": "screenshot",
           "text": "Table 3 (Alley Approach): Waxed bowling lane with flanking gutters, heavy puck, and a 6-pin rack.",
-          "imageRelPath": "screenshots/01-alley-approach.png",
+          "imageRelPath": "screenshots/01-alley-approach.webp",
           "alt": "Table 3 (Alley Approach): Waxed bowling lane with flanking gutters, heavy puck, and a 6-pin rack."
         },
         {
           "kind": "screenshot",
           "text": "After driving down Alley Approach — pins scattered across the green and score boosted.",
-          "imageRelPath": "screenshots/02-bowling-strike.png",
+          "imageRelPath": "screenshots/02-bowling-strike.webp",
           "alt": "After driving down Alley Approach — pins scattered across the green and score boosted."
         },
         {
           "kind": "screenshot",
           "text": "Table 4 (Wax & Hanger): Waxed shuffleboard scoring zones (10, 20, 30, 50) guarding a far-edge drop-off.",
-          "imageRelPath": "screenshots/03-wax-and-hanger.png",
+          "imageRelPath": "screenshots/03-wax-and-hanger.webp",
           "alt": "Table 4 (Wax & Hanger): Waxed shuffleboard scoring zones (10, 20, 30, 50) guarding a far-edge drop-off."
         },
         {
           "kind": "screenshot",
           "text": "Heavy pucks gliding onto the waxed Shuffleboard scoring zones on Table 4.",
-          "imageRelPath": "screenshots/04-shuffleboard-deck.png",
+          "imageRelPath": "screenshots/04-shuffleboard-deck.webp",
           "alt": "Heavy pucks gliding onto the waxed Shuffleboard scoring zones on Table 4."
         }
       ],

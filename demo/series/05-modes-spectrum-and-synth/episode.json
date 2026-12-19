@@ -29,25 +29,25 @@
         {
           "kind": "screenshot",
           "text": "Pinball Rush 3-minute arcade mode on Hard difficulty with the live countdown timer in the header.",
-          "imageRelPath": "screenshots/01-pinball-rush-mode.png",
+          "imageRelPath": "screenshots/01-pinball-rush-mode.webp",
           "alt": "Pinball Rush 3-minute arcade mode on Hard difficulty with the live countdown timer in the header."
         },
         {
           "kind": "screenshot",
           "text": "ThemeCAD Spectrum picker open with theme drift locked and Synthwave palette active.",
-          "imageRelPath": "screenshots/02-spectrum-picker.png",
+          "imageRelPath": "screenshots/02-spectrum-picker.webp",
           "alt": "ThemeCAD Spectrum picker open with theme drift locked and Synthwave palette active."
         },
         {
           "kind": "screenshot",
           "text": "Solstice ThemeCAD palette applied live to both HUD tokens and the 3D tabletop arena.",
-          "imageRelPath": "screenshots/03-theme-solstice.png",
+          "imageRelPath": "screenshots/03-theme-solstice.webp",
           "alt": "Solstice ThemeCAD palette applied live to both HUD tokens and the 3D tabletop arena."
         },
         {
           "kind": "screenshot",
           "text": "Live Tartlet Synth drawer displaying the zero-asset procedural soundtrack controls alongside the arena.",
-          "imageRelPath": "screenshots/04-tartlet-synth-drawer.png",
+          "imageRelPath": "screenshots/04-tartlet-synth-drawer.webp",
           "alt": "Live Tartlet Synth drawer displaying the zero-asset procedural soundtrack controls alongside the arena."
         }
       ],

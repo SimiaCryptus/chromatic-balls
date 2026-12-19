@@ -29,25 +29,25 @@
         {
           "kind": "screenshot",
           "text": "Table 2 (Three-Rail Lounge): Central diamond billiard island with four corner pockets and object balls.",
-          "imageRelPath": "screenshots/01-three-rail-lounge.png",
+          "imageRelPath": "screenshots/01-three-rail-lounge.webp",
           "alt": "Table 2 (Three-Rail Lounge): Central diamond billiard island with four corner pockets and object balls."
         },
         {
           "kind": "screenshot",
           "text": "Spin widget in the bottom-left adjusted for forward follow and right-hand rail English.",
-          "imageRelPath": "screenshots/02-english-spin-dial.png",
+          "imageRelPath": "screenshots/02-english-spin-dial.webp",
           "alt": "Spin widget in the bottom-left adjusted for forward follow and right-hand rail English."
         },
         {
           "kind": "screenshot",
           "text": "Dynamic 3D Follow Camera tracking the cue ball across the Three-Rail Lounge.",
-          "imageRelPath": "screenshots/03-camera-follow.png",
+          "imageRelPath": "screenshots/03-camera-follow.webp",
           "alt": "Dynamic 3D Follow Camera tracking the cue ball across the Three-Rail Lounge."
         },
         {
           "kind": "screenshot",
           "text": "Overhead 3D Camera view providing a clear top-down read of rails, pockets, and diamond geometry.",
-          "imageRelPath": "screenshots/04-camera-overhead.png",
+          "imageRelPath": "screenshots/04-camera-overhead.webp",
           "alt": "Overhead 3D Camera view providing a clear top-down read of rails, pockets, and diamond geometry."
         }
       ],
