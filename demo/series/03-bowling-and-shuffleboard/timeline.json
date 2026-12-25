@@ -3,8 +3,8 @@
   "slug": "03-bowling-and-shuffleboard",
   "title": "Episode 3 — Bowling & Shuffleboard",
   "projectName": "Chromatic Balls",
-  "generatedAt": "2026-12-17T13:19:07.332Z",
-  "clockOriginEpochMs": 1797513482022,
+  "generatedAt": "2026-12-25T02:33:55.548Z",
+  "clockOriginEpochMs": 1798165967157,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 61400,
-    "rawVideoDurationMs": 60880
+    "durationMs": 63520,
+    "rawVideoDurationMs": 63000
   },
   "segments": {
     "introSplash": {
-      "startMs": 23,
-      "endMs": 2536,
-      "durationMs": 2513,
+      "startMs": 3,
+      "endMs": 2477,
+      "durationMs": 2474,
       "label": "Bowling & Shuffleboard"
     },
     "gameplay": {
-      "startMs": 2536,
-      "endMs": 56029,
-      "durationMs": 53493,
+      "startMs": 2477,
+      "endMs": 58300,
+      "durationMs": 55823,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 56029,
-      "endMs": 59908,
-      "durationMs": 3879,
+      "startMs": 58300,
+      "endMs": 62204,
+      "durationMs": 3904,
       "label": "Explore Chromatic Balls"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 3: Alley Approach pin strikes and Wax & Hanger shuffleboard deck",
         "status": "passed",
         "startMs": 0,
-        "endMs": 59909,
-        "durationMs": 59974
+        "endMs": 62205,
+        "durationMs": 62266
       }
     ]
   },
@@ -49,17 +49,17 @@
     {
       "kind": "splash_intro",
       "label": "Bowling & Shuffleboard",
-      "startMs": 23,
-      "endMs": 2536,
+      "startMs": 3,
+      "endMs": 2477,
       "box": {
-        "x": 164.3,
-        "y": 306.3,
-        "width": 1111.5,
-        "height": 405.6,
-        "normX": 0.1141,
-        "normY": 0.3063,
-        "normWidth": 0.7718,
-        "normHeight": 0.4056
+        "x": 165.1,
+        "y": 308.5,
+        "width": 1109.7,
+        "height": 405,
+        "normX": 0.1147,
+        "normY": 0.3085,
+        "normWidth": 0.7706,
+        "normHeight": 0.405
       },
       "data": {
         "badge": "Episode 3",
@@ -74,14 +74,14 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2513
+      "durationMs": 2474
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 5317,
-      "endMs": 14517,
-      "durationMs": 9200,
+      "startMs": 5567,
+      "endMs": 14687,
+      "durationMs": 9120,
       "data": {
         "cueIndex": 1,
         "text": "Now we roll onto Table Three, Alley Approach — a fusion of Golf and Bowling with a waxed central lane, flanking gutters, and a six-pin rack.",
@@ -93,8 +93,8 @@
     {
       "kind": "screenshot",
       "label": "alley-approach",
-      "startMs": 14991,
-      "endMs": 15528,
+      "startMs": 15150,
+      "endMs": 16229,
       "data": {
         "slug": "alley-approach",
         "narrative": "Table 3 (Alley Approach): Waxed bowling lane with flanking gutters, heavy puck, and a 6-pin rack.",
@@ -102,14 +102,14 @@
         "index": 1
       },
       "id": 3,
-      "durationMs": 537
+      "durationMs": 1079
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 15528,
-      "endMs": 24648,
-      "durationMs": 9120,
+      "startMs": 16229,
+      "endMs": 25509,
+      "durationMs": 9280,
       "data": {
         "cueIndex": 2,
         "text": "Driving straight through the heavy puck sends a cascade into the head pin. Clearing the rack on the first hit awards a Strike and a one point five times multiplier.",
@@ -121,8 +121,8 @@
     {
       "kind": "screenshot",
       "label": "bowling-strike",
-      "startMs": 25122,
-      "endMs": 25680,
+      "startMs": 25983,
+      "endMs": 26903,
       "data": {
         "slug": "bowling-strike",
         "narrative": "After driving down Alley Approach — pins scattered across the green and score boosted.",
@@ -130,14 +130,14 @@
         "index": 2
       },
       "id": 5,
-      "durationMs": 558
+      "durationMs": 920
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 26180,
-      "endMs": 35780,
-      "durationMs": 9600,
+      "startMs": 27485,
+      "endMs": 37325,
+      "durationMs": 9840,
       "data": {
         "cueIndex": 3,
         "text": "Table Four, Wax and Hanger, brings Shuffleboard onto the felt. Push heavy pucks and prism balls onto the scoring bands worth ten to fifty points.",
@@ -149,8 +149,8 @@
     {
       "kind": "screenshot",
       "label": "wax-and-hanger",
-      "startMs": 36246,
-      "endMs": 36816,
+      "startMs": 37793,
+      "endMs": 38781,
       "data": {
         "slug": "wax-and-hanger",
         "narrative": "Table 4 (Wax & Hanger): Waxed shuffleboard scoring zones (10, 20, 30, 50) guarding a far-edge drop-off.",
@@ -158,13 +158,13 @@
         "index": 3
       },
       "id": 7,
-      "durationMs": 570
+      "durationMs": 988
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 36816,
-      "endMs": 45456,
+      "startMs": 38781,
+      "endMs": 47421,
       "durationMs": 8640,
       "data": {
         "cueIndex": 4,
@@ -177,8 +177,8 @@
     {
       "kind": "screenshot",
       "label": "shuffleboard-deck",
-      "startMs": 45937,
-      "endMs": 46517,
+      "startMs": 47899,
+      "endMs": 48877,
       "data": {
         "slug": "shuffleboard-deck",
         "narrative": "Heavy pucks gliding onto the waxed Shuffleboard scoring zones on Table 4.",
@@ -186,14 +186,14 @@
         "index": 4
       },
       "id": 9,
-      "durationMs": 580
+      "durationMs": 978
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 46517,
-      "endMs": 55557,
-      "durationMs": 9040,
+      "startMs": 48877,
+      "endMs": 57837,
+      "durationMs": 8960,
       "data": {
         "cueIndex": 5,
         "text": "Bowling Strikes and Shuffleboard Hangers supercharge every scorecard. Next, the table comes alive with Pinball flippers and Chromatic Multiball.",
@@ -205,8 +205,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Chromatic Balls",
-      "startMs": 56029,
-      "endMs": 59908,
+      "startMs": 58300,
+      "endMs": 62204,
       "box": {
         "x": 168.4,
         "y": 276.8,
@@ -234,7 +234,7 @@
         }
       },
       "id": 11,
-      "durationMs": 3879
+      "durationMs": 3904
     }
   ]
 }

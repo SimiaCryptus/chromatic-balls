@@ -3,8 +3,8 @@
   "slug": "01-tee-off-and-basics",
   "title": "Episode 1 — Tee Off & Core Loop",
   "projectName": "Chromatic Balls",
-  "generatedAt": "2026-12-17T13:16:43.875Z",
-  "clockOriginEpochMs": 1797513313379,
+  "generatedAt": "2026-12-25T02:30:59.921Z",
+  "clockOriginEpochMs": 1798165775656,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 79160,
-    "rawVideoDurationMs": 78640
+    "durationMs": 77400,
+    "rawVideoDurationMs": 76880
   },
   "segments": {
     "introSplash": {
-      "startMs": 66,
-      "endMs": 2854,
-      "durationMs": 2788,
+      "startMs": 68,
+      "endMs": 2603,
+      "durationMs": 2535,
       "label": "Tee Off & Core Loop"
     },
     "gameplay": {
-      "startMs": 2854,
-      "endMs": 75268,
-      "durationMs": 72414,
+      "startMs": 2603,
+      "endMs": 72603,
+      "durationMs": 70000,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 75268,
-      "endMs": 79202,
-      "durationMs": 3934,
+      "startMs": 72603,
+      "endMs": 76571,
+      "durationMs": 3968,
       "label": "Explore Chromatic Balls"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 1: Title screen, slingshot shots, pockets, and controls",
         "status": "passed",
         "startMs": 0,
-        "endMs": 79204,
-        "durationMs": 79557
+        "endMs": 76573,
+        "durationMs": 76687
       }
     ]
   },
@@ -49,8 +49,8 @@
     {
       "kind": "splash_intro",
       "label": "Tee Off & Core Loop",
-      "startMs": 66,
-      "endMs": 2854,
+      "startMs": 68,
+      "endMs": 2603,
       "box": {
         "x": 168.4,
         "y": 316.7,
@@ -74,14 +74,14 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2788
+      "durationMs": 2535
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 12157,
-      "endMs": 22477,
-      "durationMs": 10320,
+      "startMs": 6573,
+      "endMs": 16973,
+      "durationMs": 10400,
       "data": {
         "cueIndex": 1,
         "text": "Welcome to Chromatic Balls — a three-D tabletop physics arena uniting Golf, Pool, Billiards, Bowling, Shuffleboard, and Pinball on one live felt.",
@@ -93,8 +93,8 @@
     {
       "kind": "screenshot",
       "label": "title-screen",
-      "startMs": 22977,
-      "endMs": 24043,
+      "startMs": 17444,
+      "endMs": 18903,
       "data": {
         "slug": "title-screen",
         "narrative": "Chromatic Balls title overlay with Grand Circuit mode and Table 1 selected over the 3D tabletop.",
@@ -102,14 +102,14 @@
         "index": 1
       },
       "id": 3,
-      "durationMs": 1066
+      "durationMs": 1459
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 24043,
-      "endMs": 33883,
-      "durationMs": 9840,
+      "startMs": 18903,
+      "endMs": 28823,
+      "durationMs": 9920,
       "data": {
         "cueIndex": 2,
         "text": "Let us tee off on Table One, The Velvet Tee. The rule strip shows the active sports, while the top bar tracks Stroke, Par, Score, and Combo.",
@@ -121,21 +121,21 @@
     {
       "kind": "click",
       "label": "btn-primary",
-      "startMs": 26921,
-      "endMs": 27765,
+      "startMs": 21342,
+      "endMs": 22025,
       "point": {
         "x": 720,
-        "y": 682.7,
+        "y": 664.2,
         "normX": 0.5,
-        "normY": 0.6827
+        "normY": 0.6642
       },
       "box": {
         "x": 673.1,
-        "y": 662.7,
+        "y": 644.2,
         "width": 93.8,
         "height": 40,
         "normX": 0.4674,
-        "normY": 0.6627,
+        "normY": 0.6442,
         "normWidth": 0.0652,
         "normHeight": 0.04
       },
@@ -147,16 +147,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 24044
+        "glideStartMs": 18904
       },
       "id": 5,
-      "durationMs": 844
+      "durationMs": 683
     },
     {
       "kind": "screenshot",
       "label": "table-one-tee",
-      "startMs": 34352,
-      "endMs": 34739,
+      "startMs": 29299,
+      "endMs": 30282,
       "data": {
         "slug": "table-one-tee",
         "narrative": "Table 1 (The Velvet Tee): Cue ball on the tee, colored object balls, sand trap, and glowing Golf Cup.",
@@ -164,14 +164,14 @@
         "index": 2
       },
       "id": 6,
-      "durationMs": 387
+      "durationMs": 983
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 34739,
-      "endMs": 43139,
-      "durationMs": 8400,
+      "startMs": 30282,
+      "endMs": 38522,
+      "durationMs": 8240,
       "data": {
         "cueIndex": 3,
         "text": "Drag back from the cue ball like a slingshot and release to fire. Potting colored object balls builds your combo multiplier across the table.",
@@ -183,29 +183,29 @@
     {
       "kind": "drag",
       "label": "#game-canvas",
-      "startMs": 35594,
-      "endMs": 37076,
+      "startMs": 31239,
+      "endMs": 33205,
       "from": {
         "x": 345.6,
-        "y": 560,
+        "y": 541.5,
         "normX": 0.24,
-        "normY": 0.56
+        "normY": 0.5415
       },
       "to": {
         "x": 201.6,
-        "y": 595.2,
+        "y": 578.2,
         "normX": 0.14,
-        "normY": 0.5952
+        "normY": 0.5782
       },
       "box": {
         "x": 0,
-        "y": 120,
+        "y": 83,
         "width": 1440,
-        "height": 880,
+        "height": 917,
         "normX": 0,
-        "normY": 0.12,
+        "normY": 0.083,
         "normWidth": 1,
-        "normHeight": 0.88
+        "normHeight": 0.917
       },
       "target": {
         "selector": "#game-canvas",
@@ -220,16 +220,16 @@
           0.14,
           0.54
         ],
-        "glideStartMs": 34762
+        "glideStartMs": 30300
       },
       "id": 8,
-      "durationMs": 1482
+      "durationMs": 1966
     },
     {
       "kind": "screenshot",
       "label": "opening-break",
-      "startMs": 43613,
-      "endMs": 43858,
+      "startMs": 40114,
+      "endMs": 41213,
       "data": {
         "slug": "opening-break",
         "narrative": "After the opening break shot on The Velvet Tee — stroke counter and live score updated.",
@@ -237,14 +237,14 @@
         "index": 3
       },
       "id": 9,
-      "durationMs": 245
+      "durationMs": 1099
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 43858,
-      "endMs": 52098,
-      "durationMs": 8240,
+      "startMs": 41213,
+      "endMs": 49293,
+      "durationMs": 8080,
       "data": {
         "cueIndex": 4,
         "text": "To close the hole, guide the cue ball gently into the glowing green Golf Cup — slow enough not to lip out — to earn your Par bonus.",
@@ -256,8 +256,8 @@
     {
       "kind": "screenshot",
       "label": "approach-shot",
-      "startMs": 52581,
-      "endMs": 53081,
+      "startMs": 49783,
+      "endMs": 50819,
       "data": {
         "slug": "approach-shot",
         "narrative": "Cue ball advancing toward the glowing green Golf Cup on the far right of the tabletop.",
@@ -265,14 +265,14 @@
         "index": 4
       },
       "id": 11,
-      "durationMs": 500
+      "durationMs": 1036
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 53081,
-      "endMs": 62201,
-      "durationMs": 9120,
+      "startMs": 50819,
+      "endMs": 59859,
+      "durationMs": 9040,
       "data": {
         "cueIndex": 5,
         "text": "Need a refresher mid-round? Tap the question mark button for all six-sport rules and keyboard shortcuts, or hit Reset anytime to replay the hole.",
@@ -284,21 +284,21 @@
     {
       "kind": "click",
       "label": "btn-help",
-      "startMs": 55535,
-      "endMs": 56088,
+      "startMs": 52552,
+      "endMs": 53127,
       "point": {
         "x": 1411,
-        "y": 61,
+        "y": 24,
         "normX": 0.9799,
-        "normY": 0.061
+        "normY": 0.024
       },
       "box": {
         "x": 1396,
-        "y": 45,
+        "y": 8,
         "width": 30,
         "height": 32,
         "normX": 0.9694,
-        "normY": 0.045,
+        "normY": 0.008,
         "normWidth": 0.0208,
         "normHeight": 0.032
       },
@@ -311,16 +311,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 53081
+        "glideStartMs": 50820
       },
       "id": 13,
-      "durationMs": 553
+      "durationMs": 575
     },
     {
       "kind": "screenshot",
       "label": "help-modal",
-      "startMs": 62684,
-      "endMs": 63124,
+      "startMs": 60344,
+      "endMs": 61416,
       "data": {
         "slug": "help-modal",
         "narrative": "Controls & 6-Sport Rules modal detailing slingshot aiming, English spin, flippers, and shortcuts.",
@@ -328,13 +328,13 @@
         "index": 5
       },
       "id": 14,
-      "durationMs": 440
+      "durationMs": 1072
     },
     {
       "kind": "click",
       "label": "btn-close-help",
-      "startMs": 65574,
-      "endMs": 66256,
+      "startMs": 63143,
+      "endMs": 63717,
       "point": {
         "x": 948,
         "y": 325.7,
@@ -359,17 +359,17 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 63124
+        "glideStartMs": 61416
       },
       "id": 15,
-      "durationMs": 682
+      "durationMs": 574
     },
     {
       "kind": "narration",
       "label": "cue-6",
-      "startMs": 66284,
-      "endMs": 74764,
-      "durationMs": 8480,
+      "startMs": 63724,
+      "endMs": 72124,
+      "durationMs": 8400,
       "data": {
         "cueIndex": 6,
         "text": "That is the core loop of Chromatic Balls. Up next, we add English spin, three-rail bank shots, and live three-D camera angles.",
@@ -381,8 +381,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Chromatic Balls",
-      "startMs": 75268,
-      "endMs": 79202,
+      "startMs": 72603,
+      "endMs": 76571,
       "box": {
         "x": 168.4,
         "y": 276.8,
@@ -410,7 +410,7 @@
         }
       },
       "id": 17,
-      "durationMs": 3934
+      "durationMs": 3968
     }
   ]
 }

@@ -3,8 +3,8 @@
   "slug": "02-english-spin-and-caroms",
   "title": "Episode 2 — English Spin & 3D Cameras",
   "projectName": "Chromatic Balls",
-  "generatedAt": "2026-12-17T13:18:01.915Z",
-  "clockOriginEpochMs": 1797513404147,
+  "generatedAt": "2026-12-25T02:32:33.102Z",
+  "clockOriginEpochMs": 1798165875826,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 72200,
-    "rawVideoDurationMs": 71680
+    "durationMs": 70600,
+    "rawVideoDurationMs": 70080
   },
   "segments": {
     "introSplash": {
-      "startMs": 24,
-      "endMs": 2579,
-      "durationMs": 2555,
+      "startMs": 5,
+      "endMs": 2513,
+      "durationMs": 2508,
       "label": "English Spin & 3D Cameras"
     },
     "gameplay": {
-      "startMs": 2579,
-      "endMs": 66870,
-      "durationMs": 64291,
+      "startMs": 2513,
+      "endMs": 65494,
+      "durationMs": 62981,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 66870,
-      "endMs": 70754,
-      "durationMs": 3884,
+      "startMs": 65494,
+      "endMs": 69478,
+      "durationMs": 3984,
       "label": "Explore Chromatic Balls"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 2: Three-Rail Lounge, English spin, and 3D camera cycling",
         "status": "passed",
         "startMs": 0,
-        "endMs": 70756,
-        "durationMs": 70912
+        "endMs": 69479,
+        "durationMs": 69547
       }
     ]
   },
@@ -49,8 +49,8 @@
     {
       "kind": "splash_intro",
       "label": "English Spin & 3D Cameras",
-      "startMs": 24,
-      "endMs": 2579,
+      "startMs": 5,
+      "endMs": 2513,
       "box": {
         "x": 163.5,
         "y": 304.4,
@@ -73,14 +73,14 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2555
+      "durationMs": 2508
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 8124,
-      "endMs": 16924,
-      "durationMs": 8800,
+      "startMs": 4541,
+      "endMs": 13421,
+      "durationMs": 8880,
       "data": {
         "cueIndex": 1,
         "text": "Table Two is the Three-Rail Lounge, where Pool meets Billiards around a central diamond island. Bank off cushions to stack carom bonuses.",
@@ -92,8 +92,8 @@
     {
       "kind": "screenshot",
       "label": "three-rail-lounge",
-      "startMs": 17445,
-      "endMs": 18315,
+      "startMs": 13900,
+      "endMs": 15034,
       "data": {
         "slug": "three-rail-lounge",
         "narrative": "Table 2 (Three-Rail Lounge): Central diamond billiard island with four corner pockets and object balls.",
@@ -101,14 +101,14 @@
         "index": 1
       },
       "id": 3,
-      "durationMs": 870
+      "durationMs": 1134
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 18315,
-      "endMs": 29435,
-      "durationMs": 11120,
+      "startMs": 15034,
+      "endMs": 26074,
+      "durationMs": 11040,
       "data": {
         "cueIndex": 2,
         "text": "In the bottom-left corner sits the Cue Ball English dial. Use the W, S, Q, and E keys — or drag the red dot — to apply follow, draw, and rail curve.",
@@ -120,63 +120,63 @@
     {
       "kind": "key",
       "label": "KeyW",
-      "startMs": 18315,
-      "endMs": 18670,
+      "startMs": 15034,
+      "endMs": 15342,
       "data": {
         "key": "KeyW"
       },
       "id": 5,
-      "durationMs": 355
-    },
-    {
-      "kind": "key",
-      "label": "KeyW",
-      "startMs": 18670,
-      "endMs": 18978,
-      "data": {
-        "key": "KeyW"
-      },
-      "id": 6,
       "durationMs": 308
     },
     {
       "kind": "key",
+      "label": "KeyW",
+      "startMs": 15342,
+      "endMs": 15637,
+      "data": {
+        "key": "KeyW"
+      },
+      "id": 6,
+      "durationMs": 295
+    },
+    {
+      "kind": "key",
       "label": "KeyE",
-      "startMs": 18978,
-      "endMs": 19470,
+      "startMs": 15637,
+      "endMs": 15932,
       "data": {
         "key": "KeyE"
       },
       "id": 7,
-      "durationMs": 492
+      "durationMs": 295
     },
     {
       "kind": "key",
       "label": "KeyE",
-      "startMs": 19470,
-      "endMs": 19800,
+      "startMs": 15932,
+      "endMs": 16230,
       "data": {
         "key": "KeyE"
       },
       "id": 8,
-      "durationMs": 330
+      "durationMs": 298
     },
     {
       "kind": "key",
       "label": "KeyE",
-      "startMs": 19800,
-      "endMs": 20187,
+      "startMs": 16230,
+      "endMs": 16613,
       "data": {
         "key": "KeyE"
       },
       "id": 9,
-      "durationMs": 387
+      "durationMs": 383
     },
     {
       "kind": "screenshot",
       "label": "english-spin-dial",
-      "startMs": 29931,
-      "endMs": 30633,
+      "startMs": 26537,
+      "endMs": 27538,
       "data": {
         "slug": "english-spin-dial",
         "narrative": "Spin widget in the bottom-left adjusted for forward follow and right-hand rail English.",
@@ -184,14 +184,14 @@
         "index": 2
       },
       "id": 10,
-      "durationMs": 702
+      "durationMs": 1001
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 30633,
-      "endMs": 38473,
-      "durationMs": 7840,
+      "startMs": 27539,
+      "endMs": 35219,
+      "durationMs": 7680,
       "data": {
         "cueIndex": 3,
         "text": "With heavy right-hand English dialed in, watch the cue ball kiss the upper cushion and bend around the diamond island toward the object balls.",
@@ -203,9 +203,9 @@
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 38945,
-      "endMs": 47105,
-      "durationMs": 8160,
+      "startMs": 35681,
+      "endMs": 43921,
+      "durationMs": 8240,
       "data": {
         "cueIndex": 4,
         "text": "Press V or tap the Camera button to switch from the three-D Table view into dynamic Follow Cam, tracking the cue ball right down the felt.",
@@ -217,21 +217,21 @@
     {
       "kind": "click",
       "label": "btn-camera",
-      "startMs": 41094,
-      "endMs": 41774,
+      "startMs": 37384,
+      "endMs": 37945,
       "point": {
         "x": 934,
-        "y": 61,
+        "y": 24,
         "normX": 0.6486,
-        "normY": 0.061
+        "normY": 0.024
       },
       "box": {
         "x": 877.3,
-        "y": 45,
+        "y": 8,
         "width": 113.2,
         "height": 32,
         "normX": 0.6093,
-        "normY": 0.045,
+        "normY": 0.008,
         "normWidth": 0.0786,
         "normHeight": 0.032
       },
@@ -243,16 +243,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 38957
+        "glideStartMs": 35689
       },
       "id": 13,
-      "durationMs": 680
+      "durationMs": 561
     },
     {
       "kind": "screenshot",
       "label": "camera-follow",
-      "startMs": 47595,
-      "endMs": 48302,
+      "startMs": 44392,
+      "endMs": 45562,
       "data": {
         "slug": "camera-follow",
         "narrative": "Dynamic 3D Follow Camera tracking the cue ball across the Three-Rail Lounge.",
@@ -260,14 +260,14 @@
         "index": 3
       },
       "id": 14,
-      "durationMs": 707
+      "durationMs": 1170
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 48330,
-      "endMs": 56410,
-      "durationMs": 8080,
+      "startMs": 46590,
+      "endMs": 54590,
+      "durationMs": 8000,
       "data": {
         "cueIndex": 5,
         "text": "One more tap switches to Overhead view — ideal for lining up precision bank angles and reading tight pockets across the entire arena.",
@@ -279,21 +279,21 @@
     {
       "kind": "click",
       "label": "btn-camera",
-      "startMs": 50578,
-      "endMs": 51085,
+      "startMs": 48597,
+      "endMs": 49238,
       "point": {
         "x": 926.5,
-        "y": 61,
+        "y": 24,
         "normX": 0.6434,
-        "normY": 0.061
+        "normY": 0.024
       },
       "box": {
         "x": 862.3,
-        "y": 45,
+        "y": 8,
         "width": 128.3,
         "height": 32,
         "normX": 0.5988,
-        "normY": 0.045,
+        "normY": 0.008,
         "normWidth": 0.0891,
         "normHeight": 0.032
       },
@@ -305,16 +305,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 48342
+        "glideStartMs": 46602
       },
       "id": 16,
-      "durationMs": 507
+      "durationMs": 641
     },
     {
       "kind": "click",
       "label": "btn-spin-reset",
-      "startMs": 53260,
-      "endMs": 53837,
+      "startMs": 51148,
+      "endMs": 51661,
       "point": {
         "x": 51,
         "y": 968,
@@ -339,16 +339,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 51096
+        "glideStartMs": 49261
       },
       "id": 17,
-      "durationMs": 577
+      "durationMs": 513
     },
     {
       "kind": "screenshot",
       "label": "camera-overhead",
-      "startMs": 56879,
-      "endMs": 57278,
+      "startMs": 55064,
+      "endMs": 56138,
       "data": {
         "slug": "camera-overhead",
         "narrative": "Overhead 3D Camera view providing a clear top-down read of rails, pockets, and diamond geometry.",
@@ -356,14 +356,14 @@
         "index": 4
       },
       "id": 18,
-      "durationMs": 399
+      "durationMs": 1074
     },
     {
       "kind": "narration",
       "label": "cue-6",
-      "startMs": 57278,
-      "endMs": 66398,
-      "durationMs": 9120,
+      "startMs": 56138,
+      "endMs": 65018,
+      "durationMs": 8880,
       "data": {
         "cueIndex": 6,
         "text": "Master English spin and camera angles, and no rail shot is out of reach. Next, we head down the waxed lane for Bowling and Shuffleboard.",
@@ -375,8 +375,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Chromatic Balls",
-      "startMs": 66870,
-      "endMs": 70754,
+      "startMs": 65494,
+      "endMs": 69478,
       "box": {
         "x": 168.4,
         "y": 276.8,
@@ -404,7 +404,7 @@
         }
       },
       "id": 20,
-      "durationMs": 3884
+      "durationMs": 3984
     }
   ]
 }

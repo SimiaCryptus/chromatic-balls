@@ -3,8 +3,8 @@
   "slug": "05-modes-spectrum-and-synth",
   "title": "Episode 5 — Modes, Spectrum & Synth",
   "projectName": "Chromatic Balls",
-  "generatedAt": "2026-12-17T13:21:54.100Z",
-  "clockOriginEpochMs": 1797513634764,
+  "generatedAt": "2026-12-25T02:37:26.065Z",
+  "clockOriginEpochMs": 1798166163896,
   "viewport": {
     "width": 1440,
     "height": 1000
@@ -13,26 +13,26 @@
     "videoRelPath": "video.mp4",
     "srtRelPath": "video.srt",
     "vttRelPath": "video.vtt",
-    "durationMs": 72600,
-    "rawVideoDurationMs": 72080
+    "durationMs": 73840,
+    "rawVideoDurationMs": 73320
   },
   "segments": {
     "introSplash": {
-      "startMs": 4,
-      "endMs": 2494,
-      "durationMs": 2490,
+      "startMs": 3,
+      "endMs": 2485,
+      "durationMs": 2482,
       "label": "Modes, Spectrum & Synth"
     },
     "gameplay": {
-      "startMs": 2494,
-      "endMs": 68256,
-      "durationMs": 65762,
+      "startMs": 2485,
+      "endMs": 69556,
+      "durationMs": 67071,
       "label": "gameplay"
     },
     "outroSplash": {
-      "startMs": 68256,
-      "endMs": 72183,
-      "durationMs": 3927,
+      "startMs": 69556,
+      "endMs": 73499,
+      "durationMs": 3943,
       "label": "Explore Chromatic Balls"
     },
     "sections": [
@@ -40,8 +40,8 @@
         "title": "Episode 5: Arcade modes, ThemeCAD Spectrum themes, and live Tartlet Synth",
         "status": "passed",
         "startMs": 0,
-        "endMs": 72184,
-        "durationMs": 72249
+        "endMs": 73500,
+        "durationMs": 73560
       }
     ]
   },
@@ -49,8 +49,8 @@
     {
       "kind": "splash_intro",
       "label": "Modes, Spectrum & Synth",
-      "startMs": 4,
-      "endMs": 2494,
+      "startMs": 3,
+      "endMs": 2485,
       "box": {
         "x": 165.1,
         "y": 308.5,
@@ -74,14 +74,14 @@
         "theme": "system"
       },
       "id": 1,
-      "durationMs": 2490
+      "durationMs": 2482
     },
     {
       "kind": "narration",
       "label": "cue-1",
-      "startMs": 4780,
-      "endMs": 13820,
-      "durationMs": 9040,
+      "startMs": 3956,
+      "endMs": 12916,
+      "durationMs": 8960,
       "data": {
         "cueIndex": 1,
         "text": "Beyond the Grand Circuit, Chromatic Balls offers Par Attack for pure Golf scorecards and Pinball Rush — a frantic three-minute arcade sprint.",
@@ -93,21 +93,21 @@
     {
       "kind": "select",
       "label": "select-mode",
-      "startMs": 4780,
-      "endMs": 7065,
+      "startMs": 3956,
+      "endMs": 6235,
       "point": {
         "x": 623,
-        "y": 626.7,
+        "y": 608.2,
         "normX": 0.4326,
-        "normY": 0.6267
+        "normY": 0.6082
       },
       "box": {
         "x": 502,
-        "y": 608.7,
+        "y": 590.2,
         "width": 242,
         "height": 36,
         "normX": 0.3486,
-        "normY": 0.6087,
+        "normY": 0.5902,
         "normWidth": 0.1681,
         "normHeight": 0.036
       },
@@ -121,26 +121,26 @@
         "value": "arcade"
       },
       "id": 3,
-      "durationMs": 2285
+      "durationMs": 2279
     },
     {
       "kind": "select",
       "label": "select-table",
-      "startMs": 7065,
-      "endMs": 9444,
+      "startMs": 6235,
+      "endMs": 8475,
       "point": {
         "x": 855,
-        "y": 626.7,
+        "y": 608.2,
         "normX": 0.5938,
-        "normY": 0.6267
+        "normY": 0.6082
       },
       "box": {
         "x": 754,
-        "y": 608.7,
+        "y": 590.2,
         "width": 202,
         "height": 36,
         "normX": 0.5236,
-        "normY": 0.6087,
+        "normY": 0.5902,
         "normWidth": 0.1403,
         "normHeight": 0.036
       },
@@ -154,13 +154,13 @@
         "value": "5"
       },
       "id": 4,
-      "durationMs": 2379
+      "durationMs": 2240
     },
     {
       "kind": "narration",
       "label": "cue-2",
-      "startMs": 14279,
-      "endMs": 23079,
+      "startMs": 13373,
+      "endMs": 22173,
       "durationMs": 8800,
       "data": {
         "cueIndex": 2,
@@ -173,21 +173,21 @@
     {
       "kind": "click",
       "label": "btn-primary",
-      "startMs": 16207,
-      "endMs": 16721,
+      "startMs": 15278,
+      "endMs": 15850,
       "point": {
         "x": 720,
-        "y": 682.7,
+        "y": 664.2,
         "normX": 0.5,
-        "normY": 0.6827
+        "normY": 0.6642
       },
       "box": {
         "x": 673.1,
-        "y": 662.7,
+        "y": 644.2,
         "width": 93.8,
         "height": 40,
         "normX": 0.4674,
-        "normY": 0.6627,
+        "normY": 0.6442,
         "normWidth": 0.0652,
         "normHeight": 0.04
       },
@@ -199,16 +199,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 14279
+        "glideStartMs": 13373
       },
       "id": 6,
-      "durationMs": 514
+      "durationMs": 572
     },
     {
       "kind": "screenshot",
       "label": "pinball-rush-mode",
-      "startMs": 23566,
-      "endMs": 24116,
+      "startMs": 22653,
+      "endMs": 23508,
       "data": {
         "slug": "pinball-rush-mode",
         "narrative": "Pinball Rush 3-minute arcade mode on Hard difficulty with the live countdown timer in the header.",
@@ -216,14 +216,14 @@
         "index": 1
       },
       "id": 7,
-      "durationMs": 550
+      "durationMs": 855
     },
     {
       "kind": "narration",
       "label": "cue-3",
-      "startMs": 24116,
-      "endMs": 33716,
-      "durationMs": 9600,
+      "startMs": 23508,
+      "endMs": 32868,
+      "durationMs": 9360,
       "data": {
         "cueIndex": 3,
         "text": "Every felt, rail, and ball is powered by ThemeCAD perceptual color palettes. Open the Spectrum menu to lock theme drift or switch looks on the fly.",
@@ -235,21 +235,21 @@
     {
       "kind": "click",
       "label": "Spectrum",
-      "startMs": 25661,
-      "endMs": 26181,
+      "startMs": 24960,
+      "endMs": 25573,
       "point": {
         "x": 1345.2,
-        "y": 61,
+        "y": 24,
         "normX": 0.9342,
-        "normY": 0.061
+        "normY": 0.024
       },
       "box": {
         "x": 1302.4,
-        "y": 45,
+        "y": 8,
         "width": 85.6,
         "height": 32,
         "normX": 0.9044,
-        "normY": 0.045,
+        "normY": 0.008,
         "normWidth": 0.0595,
         "normHeight": 0.032
       },
@@ -260,29 +260,29 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 24116
+        "glideStartMs": 23508
       },
       "id": 9,
-      "durationMs": 520
+      "durationMs": 613
     },
     {
       "kind": "click",
       "label": "toggle-lock-theme",
-      "startMs": 27716,
-      "endMs": 28206,
+      "startMs": 27125,
+      "endMs": 27627,
       "point": {
         "x": 1189.5,
-        "y": 103.5,
+        "y": 66.5,
         "normX": 0.826,
-        "normY": 0.1035
+        "normY": 0.0665
       },
       "box": {
         "x": 1183,
-        "y": 97,
+        "y": 60,
         "width": 13,
         "height": 13,
         "normX": 0.8215,
-        "normY": 0.097,
+        "normY": 0.06,
         "normWidth": 0.009,
         "normHeight": 0.013
       },
@@ -292,29 +292,29 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 26181
+        "glideStartMs": 25573
       },
       "id": 10,
-      "durationMs": 490
+      "durationMs": 502
     },
     {
       "kind": "click",
       "label": "Synthwave",
-      "startMs": 29685,
-      "endMs": 30149,
+      "startMs": 29130,
+      "endMs": 29595,
       "point": {
         "x": 1278,
-        "y": 234.5,
+        "y": 197.5,
         "normX": 0.8875,
-        "normY": 0.2345
+        "normY": 0.1975
       },
       "box": {
         "x": 1179,
-        "y": 220,
+        "y": 183,
         "width": 198,
         "height": 29,
         "normX": 0.8188,
-        "normY": 0.22,
+        "normY": 0.183,
         "normWidth": 0.1375,
         "normHeight": 0.029
       },
@@ -325,16 +325,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 28219
+        "glideStartMs": 27642
       },
       "id": 11,
-      "durationMs": 464
+      "durationMs": 465
     },
     {
       "kind": "screenshot",
       "label": "spectrum-picker",
-      "startMs": 34182,
-      "endMs": 34738,
+      "startMs": 33331,
+      "endMs": 34246,
       "data": {
         "slug": "spectrum-picker",
         "narrative": "ThemeCAD Spectrum picker open with theme drift locked and Synthwave palette active.",
@@ -342,14 +342,14 @@
         "index": 2
       },
       "id": 12,
-      "durationMs": 556
+      "durationMs": 915
     },
     {
       "kind": "narration",
       "label": "cue-4",
-      "startMs": 34738,
-      "endMs": 44178,
-      "durationMs": 9440,
+      "startMs": 34246,
+      "endMs": 43846,
+      "durationMs": 9600,
       "data": {
         "cueIndex": 4,
         "text": "From neon Synthwave to crisp Daylight palettes like New Game, every theme preserves high-contrast readability across both the interface and the three-D arena.",
@@ -361,21 +361,21 @@
     {
       "kind": "click",
       "label": "New Game",
-      "startMs": 36064,
-      "endMs": 36539,
+      "startMs": 35756,
+      "endMs": 36287,
       "point": {
         "x": 1278,
-        "y": 168.5,
+        "y": 131.5,
         "normX": 0.8875,
-        "normY": 0.1685
+        "normY": 0.1315
       },
       "box": {
         "x": 1179,
-        "y": 154,
+        "y": 117,
         "width": 198,
         "height": 29,
         "normX": 0.8188,
-        "normY": 0.154,
+        "normY": 0.117,
         "normWidth": 0.1375,
         "normHeight": 0.029
       },
@@ -386,29 +386,29 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 34751
+        "glideStartMs": 34268
       },
       "id": 14,
-      "durationMs": 475
+      "durationMs": 531
     },
     {
       "kind": "click",
       "label": "Solstice",
-      "startMs": 38898,
-      "endMs": 39357,
+      "startMs": 38561,
+      "endMs": 39087,
       "point": {
         "x": 1278,
-        "y": 346.5,
+        "y": 309.5,
         "normX": 0.8875,
-        "normY": 0.3465
+        "normY": 0.3095
       },
       "box": {
         "x": 1179,
-        "y": 451,
+        "y": 414,
         "width": 198,
         "height": 29,
         "normX": 0.8188,
-        "normY": 0.451,
+        "normY": 0.414,
         "normWidth": 0.1375,
         "normHeight": 0.029
       },
@@ -419,29 +419,29 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 37360
+        "glideStartMs": 37107
       },
       "id": 15,
-      "durationMs": 459
+      "durationMs": 526
     },
     {
       "kind": "click",
       "label": "Spectrum",
-      "startMs": 41442,
-      "endMs": 41960,
+      "startMs": 41201,
+      "endMs": 41753,
       "point": {
         "x": 1345.2,
-        "y": 61,
+        "y": 24,
         "normX": 0.9342,
-        "normY": 0.061
+        "normY": 0.024
       },
       "box": {
         "x": 1302.4,
-        "y": 45,
+        "y": 8,
         "width": 85.6,
         "height": 32,
         "normX": 0.9044,
-        "normY": 0.045,
+        "normY": 0.008,
         "normWidth": 0.0595,
         "normHeight": 0.032
       },
@@ -452,16 +452,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 39966
+        "glideStartMs": 39693
       },
       "id": 16,
-      "durationMs": 518
+      "durationMs": 552
     },
     {
       "kind": "screenshot",
       "label": "theme-solstice",
-      "startMs": 44647,
-      "endMs": 45194,
+      "startMs": 44310,
+      "endMs": 45255,
       "data": {
         "slug": "theme-solstice",
         "narrative": "Solstice ThemeCAD palette applied live to both HUD tokens and the 3D tabletop arena.",
@@ -469,13 +469,13 @@
         "index": 3
       },
       "id": 17,
-      "durationMs": 547
+      "durationMs": 945
     },
     {
       "kind": "narration",
       "label": "cue-5",
-      "startMs": 45194,
-      "endMs": 55674,
+      "startMs": 45255,
+      "endMs": 55735,
       "durationMs": 10480,
       "data": {
         "cueIndex": 5,
@@ -488,21 +488,21 @@
     {
       "kind": "click",
       "label": "btn-audio-drawer",
-      "startMs": 46638,
-      "endMs": 47244,
+      "startMs": 46656,
+      "endMs": 47204,
       "point": {
         "x": 1264,
-        "y": 61,
+        "y": 24,
         "normX": 0.8778,
-        "normY": 0.061
+        "normY": 0.024
       },
       "box": {
         "x": 1233.7,
-        "y": 45,
+        "y": 8,
         "width": 60.7,
         "height": 32,
         "normX": 0.8567,
-        "normY": 0.045,
+        "normY": 0.008,
         "normWidth": 0.0422,
         "normHeight": 0.032
       },
@@ -514,16 +514,16 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 45194
+        "glideStartMs": 45255
       },
       "id": 19,
-      "durationMs": 606
+      "durationMs": 548
     },
     {
       "kind": "screenshot",
       "label": "tartlet-synth-drawer",
-      "startMs": 56141,
-      "endMs": 56708,
+      "startMs": 56213,
+      "endMs": 57270,
       "data": {
         "slug": "tartlet-synth-drawer",
         "narrative": "Live Tartlet Synth drawer displaying the zero-asset procedural soundtrack controls alongside the arena.",
@@ -531,13 +531,13 @@
         "index": 4
       },
       "id": 20,
-      "durationMs": 567
+      "durationMs": 1057
     },
     {
       "kind": "click",
       "label": "btn-close-audio",
-      "startMs": 58106,
-      "endMs": 58574,
+      "startMs": 59189,
+      "endMs": 59796,
       "point": {
         "x": 1384,
         "y": 835.6,
@@ -562,17 +562,17 @@
       },
       "data": {
         "button": "left",
-        "glideStartMs": 56708
+        "glideStartMs": 57270
       },
       "id": 21,
-      "durationMs": 468
+      "durationMs": 607
     },
     {
       "kind": "narration",
       "label": "cue-6",
-      "startMs": 58585,
-      "endMs": 67785,
-      "durationMs": 9200,
+      "startMs": 59811,
+      "endMs": 69091,
+      "durationMs": 9280,
       "data": {
         "cueIndex": 6,
         "text": "Six sports, ten handcrafted tables plus Endless Tour, perceptual palettes, and live procedural synth. Thanks for watching Chromatic Balls!",
@@ -584,8 +584,8 @@
     {
       "kind": "splash_outro",
       "label": "Explore Chromatic Balls",
-      "startMs": 68256,
-      "endMs": 72183,
+      "startMs": 69556,
+      "endMs": 73499,
       "box": {
         "x": 168.4,
         "y": 276.8,
@@ -613,7 +613,7 @@
         }
       },
       "id": 23,
-      "durationMs": 3927
+      "durationMs": 3943
     }
   ]
 }
