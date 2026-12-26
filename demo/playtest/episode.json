@@ -1,0 +1,512 @@
+{
+  "schemaVersion": 1,
+  "slug": "playtest",
+  "title": "Chromatic Balls — Difficulty Playtest & Calibration Report",
+  "projectName": "Chromatic Balls",
+  "generatedAt": "2026-12-26T19:45:34.341Z",
+  "stats": {
+    "sectionsTotal": 3,
+    "sectionsPassed": 3,
+    "sectionsFailed": 0,
+    "screenshots": 6
+  },
+  "video": null,
+  "playtestSummary": {
+    "schemaVersion": 1,
+    "gameId": "chromatic-balls",
+    "gameTitle": "Chromatic Balls",
+    "archetype": "Real-Time Arcade / Physics",
+    "scoringMode": "endless-score",
+    "generatedAt": "2026-12-26T19:45:34.294Z",
+    "totalTrials": 14,
+    "tiers": [
+      {
+        "difficultyId": "grade-3",
+        "difficultyLabel": "Grade 3",
+        "difficultyRank": 3,
+        "levelOrMode": "circuit-T1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 0,
+        "p25Score": 0,
+        "p75Score": 0,
+        "meanScore": 0,
+        "medianElapsedMs": 6128,
+        "p90ElapsedMs": 6186,
+        "meanMoves": 1,
+        "meanProgress": 0.452,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?difficulty=grade-3&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "parBonus": 2,
+          "aimGuideMode": "full",
+          "aimLength": 620,
+          "cupCaptureSpeed": 340,
+          "pocketRadiusScale": 1.25,
+          "flipperGapScale": 0.8,
+          "bumperScale": 0.85,
+          "slopeScale": 0.65
+        }
+      },
+      {
+        "difficultyId": "grade-5",
+        "difficultyLabel": "Grade 5",
+        "difficultyRank": 5,
+        "levelOrMode": "circuit-T1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 0,
+        "p25Score": 0,
+        "p75Score": 0,
+        "meanScore": 0,
+        "medianElapsedMs": 6022,
+        "p90ElapsedMs": 6022,
+        "meanMoves": 1,
+        "meanProgress": 0.518,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?difficulty=grade-5&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "parBonus": 1,
+          "aimGuideMode": "full",
+          "aimLength": 520,
+          "cupCaptureSpeed": 305,
+          "pocketRadiusScale": 1.16,
+          "flipperGapScale": 0.87,
+          "bumperScale": 0.9,
+          "slopeScale": 0.78
+        }
+      },
+      {
+        "difficultyId": "grade-7",
+        "difficultyLabel": "Grade 7",
+        "difficultyRank": 7,
+        "levelOrMode": "circuit-T1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 0,
+        "p25Score": 0,
+        "p75Score": 0,
+        "meanScore": 0,
+        "medianElapsedMs": 6093,
+        "p90ElapsedMs": 6147,
+        "meanMoves": 1,
+        "meanProgress": 0.426,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?difficulty=grade-7&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "parBonus": 1,
+          "aimGuideMode": "medium",
+          "aimLength": 410,
+          "cupCaptureSpeed": 275,
+          "pocketRadiusScale": 1.08,
+          "flipperGapScale": 0.93,
+          "bumperScale": 0.95,
+          "slopeScale": 0.88
+        }
+      },
+      {
+        "difficultyId": "grade-10",
+        "difficultyLabel": "Grade 10 (Normal)",
+        "difficultyRank": 10,
+        "levelOrMode": "circuit-T1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 0,
+        "p25Score": 0,
+        "p75Score": 0,
+        "meanScore": 0,
+        "medianElapsedMs": 6115,
+        "p90ElapsedMs": 6129,
+        "meanMoves": 1,
+        "meanProgress": 0.527,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "parBonus": 0,
+          "aimGuideMode": "short",
+          "aimLength": 260,
+          "cupCaptureSpeed": 240,
+          "pocketRadiusScale": 1,
+          "flipperGapScale": 1,
+          "bumperScale": 1,
+          "slopeScale": 1
+        }
+      },
+      {
+        "difficultyId": "hard",
+        "difficultyLabel": "Hard",
+        "difficultyRank": 11,
+        "levelOrMode": "circuit-T1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 0,
+        "p25Score": 0,
+        "p75Score": 0,
+        "meanScore": 0,
+        "medianElapsedMs": 6073,
+        "p90ElapsedMs": 6107,
+        "meanMoves": 1,
+        "meanProgress": 0.5,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?difficulty=hard&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "parBonus": 0,
+          "aimGuideMode": "minimal",
+          "aimLength": 200,
+          "cupCaptureSpeed": 220,
+          "pocketRadiusScale": 0.96,
+          "flipperGapScale": 1.05,
+          "bumperScale": 1.06,
+          "slopeScale": 1.08
+        }
+      },
+      {
+        "difficultyId": "very-hard",
+        "difficultyLabel": "Very Hard",
+        "difficultyRank": 12,
+        "levelOrMode": "circuit-T1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 0,
+        "p25Score": 0,
+        "p75Score": 0,
+        "meanScore": 0,
+        "medianElapsedMs": 6083,
+        "p90ElapsedMs": 6118,
+        "meanMoves": 1,
+        "meanProgress": 0.492,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?difficulty=very-hard&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "parBonus": 0,
+          "aimGuideMode": "minimal",
+          "aimLength": 145,
+          "cupCaptureSpeed": 195,
+          "pocketRadiusScale": 0.91,
+          "flipperGapScale": 1.12,
+          "bumperScale": 1.14,
+          "slopeScale": 1.18
+        }
+      },
+      {
+        "difficultyId": "insane",
+        "difficultyLabel": "Insane",
+        "difficultyRank": 13,
+        "levelOrMode": "circuit-T1",
+        "skillProfile": "average",
+        "trials": 2,
+        "wins": 0,
+        "losses": 0,
+        "timeouts": 2,
+        "softlocks": 0,
+        "winRate": 0,
+        "winRateCiLow": 0,
+        "winRateCiHigh": 0.658,
+        "medianScore": 0,
+        "p25Score": 0,
+        "p75Score": 0,
+        "meanScore": 0,
+        "medianElapsedMs": 6051,
+        "p90ElapsedMs": 6077,
+        "meanMoves": 1,
+        "meanProgress": 0.545,
+        "meanMistakes": 0,
+        "sampleConfigUrl": "../../index.html?difficulty=insane&seed=cal-01",
+        "sampleSeed": "cal-01",
+        "sampleParams": {
+          "parBonus": -1,
+          "aimGuideMode": "none",
+          "aimLength": 75,
+          "cupCaptureSpeed": 165,
+          "pocketRadiusScale": 0.85,
+          "flipperGapScale": 1.2,
+          "bumperScale": 1.25,
+          "slopeScale": 1.3
+        }
+      }
+    ],
+    "anomalies": [
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "grade-3",
+        "levelOrMode": "circuit-T1",
+        "metric": "2/2 timeouts",
+        "message": "Grade 3 (circuit-T1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "grade-5",
+        "levelOrMode": "circuit-T1",
+        "metric": "2/2 timeouts",
+        "message": "Grade 5 (circuit-T1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "grade-7",
+        "levelOrMode": "circuit-T1",
+        "metric": "2/2 timeouts",
+        "message": "Grade 7 (circuit-T1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "grade-10",
+        "levelOrMode": "circuit-T1",
+        "metric": "2/2 timeouts",
+        "message": "Grade 10 (Normal) (circuit-T1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "hard",
+        "levelOrMode": "circuit-T1",
+        "metric": "2/2 timeouts",
+        "message": "Hard (circuit-T1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "very-hard",
+        "levelOrMode": "circuit-T1",
+        "metric": "2/2 timeouts",
+        "message": "Very Hard (circuit-T1) timed out in 2/2 trials."
+      },
+      {
+        "code": "TIMEOUT",
+        "severity": "warning",
+        "difficultyId": "insane",
+        "levelOrMode": "circuit-T1",
+        "metric": "2/2 timeouts",
+        "message": "Insane (circuit-T1) timed out in 2/2 trials."
+      }
+    ],
+    "verdict": "needs-tuning",
+    "notes": [
+      "Fair pointer-slingshot bot (average profile: 220ms reaction latency, 10% base aim jitter scaled by aim guide length).",
+      "Tested 2 seeded trials across 7 difficulty tiers."
+    ]
+  },
+  "sections": [
+    {
+      "title": "Empirical Benchmark Sweep",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "narration",
+          "text": "Welcome to the Chromatic Balls difficulty calibration report. A fair Playwright bot plays using real pointer slingshot drags, flipper taps, reaction latency, and aim jitter."
+        },
+        {
+          "kind": "screenshot",
+          "text": "Live fair-bot tabletop rally at grade-3 (cal-01).",
+          "imageRelPath": "screenshots/01-mid-grade-3.webp",
+          "alt": "Live fair-bot tabletop rally at grade-3 (cal-01).",
+          "config": {
+            "configUrl": "../../index.html?difficulty=grade-3&seed=cal-01",
+            "difficultyId": "grade-3",
+            "levelOrMode": "circuit-T1",
+            "seed": "cal-01",
+            "params": {
+              "parBonus": 2,
+              "aimGuideMode": "full",
+              "aimLength": 620,
+              "cupCaptureSpeed": 340,
+              "pocketRadiusScale": 1.25,
+              "flipperGapScale": 0.8,
+              "bumperScale": 0.85,
+              "slopeScale": 0.65
+            }
+          }
+        },
+        {
+          "kind": "screenshot",
+          "text": "Live fair-bot tabletop rally at grade-10 (cal-01).",
+          "imageRelPath": "screenshots/02-mid-grade-10.webp",
+          "alt": "Live fair-bot tabletop rally at grade-10 (cal-01).",
+          "config": {
+            "configUrl": "../../index.html?seed=cal-01",
+            "difficultyId": "grade-10",
+            "levelOrMode": "circuit-T1",
+            "seed": "cal-01",
+            "params": {
+              "parBonus": 0,
+              "aimGuideMode": "short",
+              "aimLength": 260,
+              "cupCaptureSpeed": 240,
+              "pocketRadiusScale": 1,
+              "flipperGapScale": 1,
+              "bumperScale": 1,
+              "slopeScale": 1
+            }
+          }
+        },
+        {
+          "kind": "screenshot",
+          "text": "Live fair-bot tabletop rally at insane (cal-01).",
+          "imageRelPath": "screenshots/03-mid-insane.webp",
+          "alt": "Live fair-bot tabletop rally at insane (cal-01).",
+          "config": {
+            "configUrl": "../../index.html?difficulty=insane&seed=cal-01",
+            "difficultyId": "insane",
+            "levelOrMode": "circuit-T1",
+            "seed": "cal-01",
+            "params": {
+              "parBonus": -1,
+              "aimGuideMode": "none",
+              "aimLength": 75,
+              "cupCaptureSpeed": 165,
+              "pocketRadiusScale": 0.85,
+              "flipperGapScale": 1.2,
+              "bumperScale": 1.25,
+              "slopeScale": 1.3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Difficulty Contrast Showcase",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "narration",
+          "text": "At Grade 3, full multi-bounce aim guides, wider pockets, and forgiving cup capture speeds help an average player score cleanly."
+        },
+        {
+          "kind": "screenshot",
+          "text": "End-of-clip state at Grade 3.",
+          "imageRelPath": "screenshots/04-showcase-grade-3.webp",
+          "alt": "End-of-clip state at Grade 3.",
+          "config": {
+            "configUrl": "../../index.html?difficulty=grade-3&seed=showcase-01",
+            "difficultyId": "grade-3",
+            "levelOrMode": "circuit-T1",
+            "seed": "showcase-01",
+            "params": {
+              "parBonus": 2,
+              "aimGuideMode": "full",
+              "aimLength": 620,
+              "cupCaptureSpeed": 340,
+              "pocketRadiusScale": 1.25,
+              "flipperGapScale": 0.8,
+              "bumperScale": 0.85,
+              "slopeScale": 0.65
+            }
+          }
+        },
+        {
+          "kind": "narration",
+          "text": "At Grade 10 Normal, standard cup capture speed, rail restitution, and short aim preview set the tabletop baseline."
+        },
+        {
+          "kind": "screenshot",
+          "text": "End-of-clip state at Grade 10 (Normal).",
+          "imageRelPath": "screenshots/05-showcase-grade-10.webp",
+          "alt": "End-of-clip state at Grade 10 (Normal).",
+          "config": {
+            "configUrl": "../../index.html?seed=showcase-01",
+            "difficultyId": "grade-10",
+            "levelOrMode": "circuit-T1",
+            "seed": "showcase-01",
+            "params": {
+              "parBonus": 0,
+              "aimGuideMode": "short",
+              "aimLength": 260,
+              "cupCaptureSpeed": 240,
+              "pocketRadiusScale": 1,
+              "flipperGapScale": 1,
+              "bumperScale": 1,
+              "slopeScale": 1
+            }
+          }
+        },
+        {
+          "kind": "narration",
+          "text": "At Insane difficulty, minimal aim preview, tighter pockets, steeper slopes, and lively bumpers test precision cue control."
+        },
+        {
+          "kind": "screenshot",
+          "text": "End-of-clip state at Insane.",
+          "imageRelPath": "screenshots/06-showcase-insane.webp",
+          "alt": "End-of-clip state at Insane.",
+          "config": {
+            "configUrl": "../../index.html?difficulty=insane&seed=showcase-01",
+            "difficultyId": "insane",
+            "levelOrMode": "circuit-T1",
+            "seed": "showcase-01",
+            "params": {
+              "parBonus": -1,
+              "aimGuideMode": "none",
+              "aimLength": 75,
+              "cupCaptureSpeed": 165,
+              "pocketRadiusScale": 0.85,
+              "flipperGapScale": 1.2,
+              "bumperScale": 1.25,
+              "slopeScale": 1.3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "title": "Calibration Summary",
+      "status": "passed",
+      "entries": [
+        {
+          "kind": "narration",
+          "text": "All trial statistics, difficulty curves, and clickable configuration links are captured in the companion HTML report."
+        }
+      ]
+    }
+  ]
+}

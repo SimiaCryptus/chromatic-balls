@@ -885,3 +885,108 @@ window.__CHROMATIC_BALLS__ = {
     forceAimGuide = Boolean(val);
   },
 };
+
+// Standardized read-only playtest observation adapter (visible state only; no cheating)
+window.__cognotikPlaytest = Object.freeze({
+  version: 1,
+  gameId: 'chromatic-balls',
+  getConfig() {
+    const diffId = state.difficultyId || difficultySync.get();
+    const params = new URLSearchParams();
+    if (diffId && diffId !== 'grade-10') params.set('difficulty', diffId);
+    if (state.mode && state.mode !== 'circuit') params.set('mode', state.mode);
+    if (state.tableNumber && state.tableNumber !== 1)
+      params.set('table', String(state.tableNumber));
+    const seed = new URLSearchParams(window.location.search).get('seed');
+    if (seed) params.set('seed', seed);
+    const qs = params.toString();
+    const cfg = state.difficulty || {};
+    return {
+      difficultyId: diffId,
+      levelOrMode: `${state.mode}-T${state.tableNumber}`,
+      seed: seed || undefined,
+      params: {
+        parBonus: cfg.parBonus,
+        aimGuideMode: cfg.aimGuideMode,
+        aimLength: cfg.aimLength,
+        cupCaptureSpeed: cfg.cupCaptureSpeed,
+        pocketRadiusScale: cfg.pocketRadiusScale,
+        flipperGapScale: cfg.flipperGapScale,
+        bumperScale: cfg.bumperScale,
+        slopeScale: cfg.slopeScale,
+      },
+      shareUrl: qs ? `../../index.html?${qs}` : '../../index.html',
+    };
+  },
+  getPhase() {
+    if (overlayVisible && overlayMode === 'title') return 'title';
+    if (overlayVisible && overlayMode === 'pause') return 'paused';
+    if (state.phase === 'holeComplete' || (overlayVisible && overlayMode === 'holeComplete'))
+      return 'won';
+    if (state.phase === 'gameOver' || (overlayVisible && overlayMode === 'gameOver')) return 'lost';
+    return 'playing';
+  },
+  getMetrics() {
+    const cue = state.world.cueBall;
+    const cup = state.world.cup;
+    const totalPins = state.world.pins.length;
+    const standingPins = state.world.pins.filter((p) => p.state === 'standing').length;
+    let progress = 0;
+    if (state.phase === 'holeComplete') {
+      progress = 1;
+    } else if (cup && cue) {
+      const dist = Math.hypot(cup.x - cue.x, cup.y - cue.y);
+      progress = Math.max(0, Math.min(0.95, 1 - dist / 900));
+    } else if (totalPins > 0) {
+      progress = (totalPins - standingPins) / totalPins;
+    }
+    return {
+      score: state.totalScore + state.holeScore,
+      elapsedMs: Math.round((state.rallyElapsed || 0) * 1000),
+      moves: state.strokes,
+      progress: Math.max(0, Math.min(1, progress)),
+      mistakes: Math.max(0, state.strokes - state.world.par),
+      custom: {
+        table: state.tableNumber,
+        par: state.world.par,
+        strokes: state.strokes,
+        combo: state.combo,
+        pinsStanding: standingPins,
+      },
+    };
+  },
+  getVisibleState() {
+    const rect = canvas.getBoundingClientRect();
+    const project = (wx, wy) => {
+      if (renderer.is3D && typeof renderer._worldToScreen === 'function') {
+        const pt = renderer._worldToScreen(wx, wy, 0);
+        return { x: rect.left + pt.x, y: rect.top + pt.y };
+      }
+      return {
+        x: rect.left + (renderer.offsetX || 0) + wx * (renderer.scale || 1),
+        y: rect.top + (renderer.offsetY || 0) + wy * (renderer.scale || 1),
+      };
+    };
+    const cue = state.world.cueBall;
+    const cup = state.world.cup;
+    return {
+      worldWidth: 1000,
+      worldHeight: 640,
+      canvasRect: { x: rect.left, y: rect.top, width: rect.width, height: rect.height },
+      turnPhase: state.phase,
+      cueBall: {
+        x: cue.x,
+        y: cue.y,
+        vx: cue.vx,
+        vy: cue.vy,
+        active: cue.active,
+        screen: project(cue.x, cue.y),
+      },
+      cup: cup ? { x: cup.x, y: cup.y, radius: cup.radius, screen: project(cup.x, cup.y) } : null,
+      pins: state.world.pins.filter((p) => p.state === 'standing').map((p) => ({ x: p.x, y: p.y })),
+      balls: state.world.balls.filter((b) => b.active && !b.isCue).map((b) => ({ x: b.x, y: b.y })),
+      hasFlippers: state.world.flippers.length > 0,
+      aimLength: state.difficulty?.aimLength ?? 260,
+    };
+  },
+});
